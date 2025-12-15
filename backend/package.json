@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.6.2",
+    "fastify-cors": "^6.0.3",
+    "googleapis": "^168.0.0",
+    "mysql2": "^3.15.3"
+  }
+}
